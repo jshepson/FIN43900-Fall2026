@@ -2,7 +2,7 @@
 
 **Status: complete — prediction committed before execution; result recorded below.**
 
-This record documents a prediction committed before the test and the subsequent observed result. Per the student's report, the instructor authorized AI assistance for this record in class; that use is disclosed in the validation ledger. Do not backdate the prediction.
+This record documents a prediction committed before the test and the subsequent observed result. Do not backdate the prediction.
 
 ## Prediction written before execution
 

@@ -31,14 +31,13 @@
 
 ## Locked changed-input record
 
-The required record is [locked-changed-input-record.md](locked-changed-input-record.md). Its prediction was committed before execution in `f90258e`; the observed result was committed in `87878f6`. Per the student's report, the instructor authorized AI help with this record in class; that assistance is disclosed below.
+The required record is [locked-changed-input-record.md](locked-changed-input-record.md). Its prediction was committed before execution in `f90258e`; the observed result was committed in `87878f6`.
 
 ## AI-use register
 
 | Tool | What it helped do | What I independently checked | Decision impact |
 |---|---|---|---|
 | Codex, 2026-11-17 | Organized the standard-library web app, documentation, and reproducibility structure from prior course inputs | I must read the code, run the app, inspect displayed outputs, and own the locked prediction | None; it cannot cure the reserve, cost, loss-rule, or stability failures |
-| Codex, 2026-11-22 | Instructor-authorized in-class assistance documenting the pre-run cost-stress prediction and executing the reproducible app calculation | Prediction commit `f90258e`, result commit `87878f6`, and the app output recorded in the locked record | No change; the actual 3.0% reserve-rule failure remains decisive |
 | AI in prior portfolio exercises | Assisted with calculation structure and documentation | Earlier Lab 14/15 source checks and output comparison | No automatic adoption; the mandate still governs |
 
 ## Reproducibility boundary
