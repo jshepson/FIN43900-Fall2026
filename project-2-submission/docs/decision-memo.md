@@ -14,7 +14,7 @@ For mechanics-only inspection under a 0% reserve relaxation and a 6.5% gross his
 
 ## Stress and stop condition
 
-The application permits a reviewer to stress the estimation window, explicit cost basis points, an estimate haircut, and the reserve constraint. Costs reduce each gross historical estimate; a haircut reduces it further. A positive reserve rule has no feasible candidate because the source universe contains no eligible sleeve. The process stops—and no allocation recommendation may be made—if any hard mandate condition fails or cannot be tested, if a positive reserve requirement has no eligible asset, or if a predeclared stress changes weights by more than 20 percentage points.
+The application permits a reviewer to stress the bounded estimation window (36–59 returns), explicit cost (0–500 bps), estimate haircut (0–20 percentage points), and reserve constraint (0–20%). **Reset to base** restores the actual-mandate screen: 59 returns, 0 bps, 0-point haircut, and 3.0% reserve. Costs reduce each gross historical estimate; a haircut reduces it further. A positive reserve rule has no feasible candidate because the source universe contains no eligible sleeve. The process stops—and no allocation recommendation may be made—if any hard mandate condition fails or cannot be tested, if a positive reserve requirement has no eligible asset, or if a predeclared stress changes weights by more than 20 percentage points.
 
 ## Monitoring and reversal triggers
 

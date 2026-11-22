@@ -4,6 +4,7 @@
 
 ## Before pressing record
 
+0. Enable a visible webcam overlay before recording; keep it visible for the entire video.
 1. Open Terminal, a code editor with `project-2-submission/app.py`, and a browser.
 2. In Terminal, type but do not run yet:
 

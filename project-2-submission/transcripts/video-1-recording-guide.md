@@ -4,6 +4,7 @@
 
 ## Before pressing record
 
+0. Enable a visible webcam overlay before recording; keep it visible for the entire video.
 1. Open these four browser tabs, in this order:
    - `project-2-submission/README.md` on GitHub or in your editor.
    - `project-2-submission/mandate_reference.py`.

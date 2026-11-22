@@ -4,6 +4,7 @@
 
 ## Before pressing record
 
+0. Enable a visible webcam overlay before recording; keep it visible for the entire video.
 1. Start the app in Terminal with `python3 app.py` from `project-2-submission`.
 2. In the browser, open `http://127.0.0.1:8000`.
 3. Set exactly: **Return window = 59 monthly returns**, **Costs = 0**, **Estimate haircut = 0**, **Reserve minimum = 3**. Click **Run stress**.

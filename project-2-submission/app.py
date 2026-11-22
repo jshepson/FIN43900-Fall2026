@@ -22,6 +22,7 @@ NAMES = ("QQQ", "SPY", "NVDA", "VOO")
 OBJECTIVE = 0.065
 GRID_STEP = 0.05
 MANDATE_RESERVE = 0.03
+BASE_CONTROLS = {"window": 59, "cost": 0, "haircut": 0, "reserve": 3}
 
 
 def price_data():
@@ -111,10 +112,10 @@ def number(query, key, default, lower, upper):
 
 
 def page(query):
-    window = int(number(query, "window", 59, 36, 59))
-    cost_bps = number(query, "cost", 0, 0, 500)
-    haircut = number(query, "haircut", 0, 0, 20)
-    reserve = number(query, "reserve", 3, 0, 20) / 100
+    window = int(number(query, "window", BASE_CONTROLS["window"], 36, 59))
+    cost_bps = number(query, "cost", BASE_CONTROLS["cost"], 0, 500)
+    haircut = number(query, "haircut", BASE_CONTROLS["haircut"], 0, 20)
+    reserve = number(query, "reserve", BASE_CONTROLS["reserve"], 0, 20) / 100
     as_of, means, vols, corr, momentum = estimates(window)
     equal = {name: 0.25 for name in NAMES}
     inverse_raw = {name: 1 / vols[name] for name in NAMES}
@@ -139,7 +140,7 @@ def page(query):
 <style>body{{font:16px system-ui,sans-serif;max-width:1200px;margin:2rem auto;padding:0 1rem;color:#172033}}h1{{margin-bottom:.1rem}}.warning{{background:#fff1f0;border-left:6px solid #b42318;padding:1rem;font-weight:600}}.card{{background:#f4f7fb;padding:1rem;margin:1rem 0;border-radius:8px}}table{{border-collapse:collapse;width:100%;font-size:.9rem}}th,td{{text-align:left;vertical-align:top;padding:.6rem;border:1px solid #cbd5e1}}input{{width:5rem}}footer{{color:#475569;font-size:.9rem;margin:2rem 0}}</style></head><body>
 <h1>Meridian Investment Management Application</h1><p><strong>Decision:</strong> Reject for allocation; permit only a research pilot. As-of: {as_of}; source downloaded 2026-10-22.</p>
 <div class='warning'>{stop}</div>
-<form class='card' method='get'><strong>Stress controls</strong><br><label>Return window <select name='window'><option value='59' {'selected' if window == 59 else ''}>59 monthly returns</option><option value='36' {'selected' if window == 36 else ''}>latest 36</option></select></label> <label>Costs (bps) <input name='cost' value='{cost_bps:g}'></label> <label>Estimate haircut (percentage points) <input name='haircut' value='{haircut:g}'></label> <label>Reserve minimum (%) <input name='reserve' value='{reserve * 100:g}'></label> <button>Run stress</button><p>Candidate: long-only 5% grid, minimum 6.5% net estimated return. A positive reserve setting deliberately makes this universe infeasible.</p></form>
+<form class='card' method='get'><strong>Stress controls</strong><br><label>Return window <select name='window'><option value='59' {'selected' if window == 59 else ''}>59 monthly returns</option><option value='36' {'selected' if window == 36 else ''}>latest 36</option></select></label> <label>Costs (bps) <input name='cost' type='number' min='0' max='500' step='1' value='{cost_bps:g}'></label> <label>Estimate haircut (percentage points) <input name='haircut' type='number' min='0' max='20' step='0.25' value='{haircut:g}'></label> <label>Reserve minimum (%) <input name='reserve' type='number' min='0' max='20' step='0.25' value='{reserve * 100:g}'></label> <button>Run stress</button> <a href='/?window=59&amp;cost=0&amp;haircut=0&amp;reserve=3'>Reset to base</a><p><strong>Base:</strong> 59 monthly returns; 0 bps costs; 0.0-point haircut; 3.0% reserve. Bounds: 36–59 returns, 0–500 bps costs, 0–20-point haircut, and 0–20% reserve. Candidate: long-only 5% grid, minimum 6.5% net estimated return. A positive reserve setting deliberately makes this universe infeasible.</p></form>
 <h2>Baselines and constrained candidate</h2><table><tr><th>Portfolio</th><th>Weights</th><th>Gross estimate</th><th>Net estimate</th><th>Volatility</th><th>Mandate verdict</th></tr>{rows}</table>
 <div class='card'><h2>Point-in-time signal card</h2><p><strong>Signal:</strong> trailing 12-month simple price momentum, measured only using prices available at {as_of}. It is displayed for review, not used by the optimizer or to select assets.</p><p>{signal}</p><p><strong>Data card:</strong> Yahoo Finance adjusted-close monthly prices, downloaded 2026-10-22; 2021-11-01 through 2026-10-01; USD; vendor revisions possible. Returns are simple monthly returns; arithmetic mean × 12 and sample volatility × √12. This is historical estimation, not a forecast.</p></div>
 <div class='card'><h2>Predeclared stress and stop condition</h2><p>Window stress: all 59 returns versus latest 36. With no cost/haircut and the mechanics-only 0% reserve relaxation, the prior base candidate is SPY 75% / VOO 25%; latest-36 candidate is SPY 100%. Total weight shift: 25.00%, exceeding the 20% materiality threshold.</p><p>Estimate stress: haircut estimates; cost stress: subtract stated bps from each portfolio's gross estimate; constraint stress: apply the 3.0% reserve rule. <strong>Stop:</strong> do not recommend allocation if any hard mandate rule fails/is untestable, a positive reserve rule has no eligible sleeve, or the predeclared stress changes weights by more than 20 percentage points.</p></div>

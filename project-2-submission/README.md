@@ -15,7 +15,7 @@ cd project-2-submission
 python3 app.py
 ```
 
-Open <http://127.0.0.1:8000>. Press `Ctrl+C` to stop. A reviewer can alter the estimation window, costs, estimate haircut, and reserve constraint in the web interface. The app shows two transparent baselines beside the constrained 5%-grid candidate, its mandate verdict, one point-in-time signal/data card, stresses, and the stop condition.
+Open <http://127.0.0.1:8000>. Press `Ctrl+C` to stop. A reviewer can alter the bounded estimation window, costs, estimate haircut, and reserve constraint in the web interface, then use **Reset to base** to restore 59 returns / 0 bps / 0-point haircut / 3.0% reserve. The app shows two transparent baselines beside the constrained 5%-grid candidate, its mandate verdict, one point-in-time signal/data card, stresses, and the stop condition.
 
 ## Submission folder contents
 
@@ -23,6 +23,7 @@ Open <http://127.0.0.1:8000>. Press `Ctrl+C` to stop. A reviewer can alter the e
 - `data/prices.csv` — frozen monthly adjusted-close research input.
 - `mandate_reference.py` — Lab 13's original checkable Meridian mandate, preserved as provenance.
 - `docs/decision-memo.md` — committee recommendation, allocation range, triggers, and risks.
+- `docs/input-ledger.md` — provider, date, definition, and use for every load-bearing input.
 - `docs/validation-and-ai-use.md` — data/validation/AI-use ledger and changed-input procedure.
 - `docs/locked-changed-input-record.md` — the student-authored, commit-before-run record that must be completed honestly.
 - `transcripts/` — recording-ready verbatim scripts plus exact, separate recording guides for the three required videos. Read aloud only `video-1-research-evolution.md`, `video-2-code-walkthrough.md`, and `video-3-committee-presentation.md`; use the matching `video-*-recording-guide.md` files only for on-screen actions.
@@ -38,8 +39,9 @@ The four-ticker classroom research universe is QQQ, SPY, NVDA, and VOO. It is de
 
 1. Read every displayed number and every statement in the memo; edit only if it does not accurately reflect your work.
 2. Choose one **fresh** app-control stress not already disclosed in this repository, then record the prediction in `docs/locked-changed-input-record.md` **before** running it. Commit and push that prediction. Run the selected setting, append the actual result, then commit and push again. Do not backdate or manufacture this record. The already-disclosed 59-versus-36-month comparison cannot be reused as the prediction.
-3. Start the app from a fresh terminal, screen-record the three videos using the scripts in `transcripts/`, upload them to YouTube as unlisted/public, enable captions/transcripts, and replace the `VIDEO_URL_*` placeholders in the manifest.
-4. Check each YouTube link while logged out and add its duration plus timestamp index in the manifest. If your spoken words differ from a supplied script, correct the matching transcript file so it matches the video.
-5. Replace `COMMIT_AFTER_YOUR_LOCKED_RECORD` in the manifest with the actual commit SHA. Commit and push the folder. Attach `docs/decision-memo.md` and `docs/validation-and-ai-use.md` to Brightspace, and submit the repository and three YouTube links there.
+3. Run `python3 -m unittest -v`, then start the app from a fresh terminal. Save the command/output and date in `outputs/cold-run.md`.
+4. Screen-record the three videos using the scripts in `transcripts/`. Every Project 2 video must show a live webcam view. Video 3 must open on the running app. Upload as unlisted/public and enable captions/transcripts.
+5. Check each YouTube link while logged out. Add duration, timestamp index, webcam confirmation, and caption/transcript confirmation in the manifest. If spoken words differ from a supplied script, correct the matching transcript file so it matches the video.
+6. Commit and push the folder. Attach `docs/decision-memo.md`, `docs/input-ledger.md`, and `docs/validation-and-ai-use.md` to Brightspace, and submit the repository and three YouTube links there.
 
 The video files themselves must not be committed to GitHub. The placeholder items are intentionally not marked complete because only the student can make a truthful pre-run prediction, record a video, upload it, and verify a live external link. This folder contains only Project 2 material and is the folder to share with your instructor.

@@ -4,6 +4,8 @@
 
 ## Data card and conventions
 
+The complete load-bearing-input record is [input-ledger.md](input-ledger.md). It adds provider, date, definition, and in-model use for the frozen source data, derived estimates, constraints, and every adjustable driver.
+
 | Field | Record |
 |---|---|
 | Decision / user | Meridian Foundation CIO; reject allocation, research pilot only |
@@ -19,7 +21,8 @@
 
 | Check | Expected result | Actual / decision |
 |---|---|---|
-| Cold app launch | `python3 app.py` serves a local app with no third-party packages | Required before submission; record your check in the manifest |
+| Automated regression tests | `python3 -m unittest -v` tests reserve infeasibility, base weights, cost arithmetic, bounds, and base reset | Run before submission; retain the output in `outputs/cold-run.md` |
+| Cold app launch | `python3 app.py` serves a local app with no third-party packages | Run from a fresh terminal and record the command/output/date in `outputs/cold-run.md` |
 | Weights / covariance | Candidate grid weights sum to 100%; volatility uses all covariance terms | Implemented in `app.py`; inspect in Video 2 |
 | Baselines | Equal-weight and inverse-volatility rows appear beside candidate | Present; each receives a mandate verdict |
 | Mandate reserve | 3.0% actual reserve minimum cannot be met by four-ticker universe | Fail / reject: 0.0% eligible reserve weight |
@@ -27,11 +30,12 @@
 | Cost stress | Higher bps should lower net estimate, not alter gross estimate | At 25 bps with the 59-month / 0% reserve mechanics-only setting: gross 13.105901%, net 12.855901%, and unchanged 75% SPY / 25% VOO candidate |
 | Estimate stress | Larger haircut should lower net estimate and can eliminate feasibility | Available as an app control; use in Video 2 |
 | Constraint stress | Positive reserve setting must produce no candidate, never an undisclosed relaxation | Implemented: any positive reserve minimum is infeasible |
+| Bounded driver panel | Reviewer can alter only documented window/cost/haircut/reserve ranges and restore the actual-mandate base | Implemented: bounds are displayed beside **Reset to base** (59 returns, 0 bps, 0-point haircut, 3.0% reserve) |
 | Decision | Hard-rule failure or >20-point stress shift stops allocation | Reject allocation / 0% current capital |
 
 ## Locked changed-input record
 
-The required record is [locked-changed-input-record.md](locked-changed-input-record.md). Its prediction was committed before execution in `f90258e`; the observed result was committed in `87878f6`.
+The required record is [locked-changed-input-record.md](locked-changed-input-record.md). Its prediction was committed before execution in `f90258eb5665e6e9543c0b4b4cda75851b784b0d`; the observed result was committed in `87878f6567537f1db12d363b7773a779a273af68`. The record establishes commit order and finance reasoning; it does not represent an AI-off test unless the student can independently attest that fact.
 
 ## AI-use register
 
