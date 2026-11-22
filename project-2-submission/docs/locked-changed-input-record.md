@@ -1,6 +1,6 @@
 # Locked Changed-Input Record — complete before the test
 
-**Status: prediction recorded before execution; result pending.**
+**Status: complete — prediction committed before execution; result recorded below.**
 
 This record must be written in your own words before you run the test below or ask AI for help with it. Replace every bracketed field, commit and push it, then record that immutable SHA in the second table. Do not backdate the prediction.
 
@@ -15,9 +15,9 @@ This record must be written in your own words before you run the test below or a
 
 ## Result written after execution
 
-- Command/run: pending prediction commit
-- Actual result: pending execution
-- Reconciliation: pending execution
-- Commit SHA preserving result: pending result commit
+- Command/run: `python3 -c 'import app; ... app.optimize(means, vols, corr, 25, 0, 0) ...'` from `project-2-submission`, using the same app functions as the 59-month, 0.0% reserve mechanics-only screen.
+- Actual result: The candidate remained QQQ 0% / SPY 75% / NVDA 0% / VOO 25%. Gross estimated return was 13.105901%, net estimated return was 12.855901%, and volatility was 15.555866%. The result continued to fail Meridian's actual 3.0% reserve rule.
+- Reconciliation: The result matched the prediction: the 25-basis-point cost reduced net estimated return by 0.25 percentage points without changing gross return, volatility, or weights. The 20-point weight-shift stop did not trigger for this cost test, but the recommendation remains reject / research pilot only because the actual reserve rule has no eligible sleeve.
+- Commit SHA preserving result: PENDING_RESULT_COMMIT
 
 The 59-versus-36-month comparison is already disclosed in this project and cannot honestly be a fresh prediction. Choose a new, precisely stated stress setting, make your prediction with AI off, commit it, then run only that setting and reconcile the result.
