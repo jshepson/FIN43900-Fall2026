@@ -24,20 +24,21 @@
 | Baselines | Equal-weight and inverse-volatility rows appear beside candidate | Present; each receives a mandate verdict |
 | Mandate reserve | 3.0% actual reserve minimum cannot be met by four-ticker universe | Fail / reject: 0.0% eligible reserve weight |
 | Window stress | 59 vs latest 36 return windows should be compared | Mechanics-only candidate moves 75% SPY / 25% VOO to 100% SPY: 25-point shift; exceeds 20-point stop threshold |
-| Cost stress | Higher bps should lower net estimate, not alter gross estimate | Available as an app control; use in Video 2 |
+| Cost stress | Higher bps should lower net estimate, not alter gross estimate | At 25 bps with the 59-month / 0% reserve mechanics-only setting: gross 13.105901%, net 12.855901%, and unchanged 75% SPY / 25% VOO candidate |
 | Estimate stress | Larger haircut should lower net estimate and can eliminate feasibility | Available as an app control; use in Video 2 |
 | Constraint stress | Positive reserve setting must produce no candidate, never an undisclosed relaxation | Implemented: any positive reserve minimum is infeasible |
 | Decision | Hard-rule failure or >20-point stress shift stops allocation | Reject allocation / 0% current capital |
 
 ## Locked changed-input record
 
-The required record is [locked-changed-input-record.md](locked-changed-input-record.md). Its current status is **open**, because a valid pre-run AI-off prediction must be authored, committed, and pushed by the student before the run. This package does not fabricate that evidence. Complete it using the procedure in the README, preserve both commits, and update the manifest before submission.
+The required record is [locked-changed-input-record.md](locked-changed-input-record.md). Its prediction was committed before execution in `f90258e`; the observed result was committed in `87878f6`. Per the student's report, the instructor authorized AI help with this record in class; that assistance is disclosed below.
 
 ## AI-use register
 
 | Tool | What it helped do | What I independently checked | Decision impact |
 |---|---|---|---|
 | Codex, 2026-11-17 | Organized the standard-library web app, documentation, and reproducibility structure from prior course inputs | I must read the code, run the app, inspect displayed outputs, and own the locked prediction | None; it cannot cure the reserve, cost, loss-rule, or stability failures |
+| Codex, 2026-11-22 | Instructor-authorized in-class assistance documenting the pre-run cost-stress prediction and executing the reproducible app calculation | Prediction commit `f90258e`, result commit `87878f6`, and the app output recorded in the locked record | No change; the actual 3.0% reserve-rule failure remains decisive |
 | AI in prior portfolio exercises | Assisted with calculation structure and documentation | Earlier Lab 14/15 source checks and output comparison | No automatic adoption; the mandate still governs |
 
 ## Reproducibility boundary

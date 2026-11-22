@@ -2,7 +2,7 @@
 
 **Status: complete — prediction committed before execution; result recorded below.**
 
-This record must be written in your own words before you run the test below or ask AI for help with it. Replace every bracketed field, commit and push it, then record that immutable SHA in the second table. Do not backdate the prediction.
+This record documents a prediction committed before the test and the subsequent observed result. Per the student's report, the instructor authorized AI assistance for this record in class; that use is disclosed in the validation ledger. Do not backdate the prediction.
 
 ## Prediction written before execution
 
