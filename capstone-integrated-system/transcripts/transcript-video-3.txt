@@ -1,15 +1,37 @@
-AI disclosure: I used a guarded generative-AI risk component to classify cited risk evidence, and Codex helped organize implementation and documentation. The analysis and decision are mine. This is educational only, not investment advice.
+AI disclosure: I used a guarded generative-AI risk component to organize and classify cited risk evidence. Codex also helped organize the code and documents. The analysis and decision are mine. This is for education only and is not investment advice.
 
-[Begin while the running app is visible.]
+[Start this video with the app already running and visible on screen. Keep your face visible in the camera view.]
 
-This is the Integrated Financial Analysis System running live. My committee recommendation is to defer an incremental NVIDIA purchase and keep the proposed NVIDIA sleeve at zero percent. My second recommendation is to revise, rather than approve, the system for decision use.
+Good afternoon. This is my Integrated Financial Analysis System running live. I have two recommendations for the committee.
 
-The corporate component shown here is a five-year FCFF DCF. Its frozen base case produces 176.67 dollars per share against a 223.67-dollar reference price, so the valuation gap is negative 21.01 percent. That does not meet the system's required twenty-percent margin of safety.
+First, defer an incremental NVIDIA purchase and keep the proposed NVIDIA sleeve at zero percent today.
 
-The investment component does not merely display that number. It accepts the DCF gap as an input and applies a five-percent maximum single-company sleeve. To permit any sleeve, it requires a DCF gap of at least positive twenty percent and an AI risk modifier of hold.
+Second, revise, rather than approve, this system for decision use. It is transparent and useful for a controlled pilot, but it needs updated evidence and a fuller portfolio review before it should authorize a real trade.
 
-Here is the guarded AI component. It classifies only supplied evidence and displays reduce. Its JSON must pass exact validation for structure, vocabulary, and citations before it can affect the allocation. I rejected an unsupported initial claim about debt refinancing and retained a corrected cited assessment. Because the valuation condition fails and the validated modifier is reduce, the resulting allocation remains zero.
+The purpose of this system is to connect a company analysis to a portfolio decision. The question is not only whether NVIDIA is a good company. The question is whether the available evidence is strong enough to support a position inside a portfolio with limits and mandate rules.
 
-The system cannot establish a live price, forecast NVIDIA cash flows, prove a language model's facts beyond its evidence checks, or demonstrate full reserve-portfolio feasibility. The earlier Meridian research universe lacked a reserve-eligible sleeve, which is why that constraint remains visible rather than being silently relaxed.
+The corporate-finance component on the screen is a five-year free-cash-flow DCF model. It reuses my earlier NVIDIA course work. In the base case, it estimates a value of 176.67 dollars per share. The reference price is 223.67 dollars. The valuation gap is negative 21.01 percent. Because the DCF value is below the reference price, the corporate action is defer.
 
-The action reverses only if four conditions are evidenced: a refreshed DCF shows at least a twenty-percent discount to a current documented price; operating evidence supports the cash-flow assumptions; the guarded AI assessment is hold; and the actual portfolio passes reserve and other mandate requirements. The system should be rejected for decision use if its AI guard fails, sources cannot be refreshed, or it recommends more than the five-percent cap. The committee ask today is to approve the zero-percent temporary posture and authorize a controlled system revision and source refresh—not a trade.
+This does not mean the model knows the true value of NVIDIA. It is a calculation based on stated assumptions about free cash flow growth, WACC, terminal growth, cash, debt, and diluted shares. The largest uncertainty is the future growth path for free cash flow.
+
+The investment component receives this DCF result. It does not simply display it next to a portfolio table. The valuation gap becomes an input to the allocation rule.
+
+The mandate caps a single-company sleeve at 5 percent. The system can allow a 5 percent NVIDIA sleeve only if two conditions are true. The DCF must show at least a 20 percent discount to the reference price, and the AI risk result must say hold. If either condition fails, the proposed allocation is zero.
+
+In the current base case, the DCF condition fails. The valuation gap is negative, not positive. There is also a second reason to block the allocation. The guarded AI risk modifier is reduce.
+
+The AI component has a limited job. It reads only a small, approved evidence packet and classifies the risk as hold, review, or reduce. It does not choose a stock, calculate value, or override the mandate. Before its output can be used, it must pass several checks. It has to be valid JSON. It must use only allowed risk labels and categories. It can cite only evidence IDs that I provided.
+
+The displayed AI output is reduce. It points to the DCF being below the reference price, the dependence on free-cash-flow growth assumptions, and the fact that the earlier Meridian research universe did not include a reserve-eligible sleeve. That last point matters because a favorable company analysis cannot fix a missing portfolio reserve requirement.
+
+I challenged the AI during development. An early response claimed that NVIDIA had debt-refinancing pressure. I rejected that claim because it was not supported by the evidence I provided. The corrected result uses only approved, cited evidence. This is why the system uses AI as a controlled reviewer, not as an automatic decision maker.
+
+The system includes a cross-component test. In that test, the company gets a favorable 25 percent valuation discount, but the AI label remains reduce. The result is still zero percent. This proves a positive valuation alone cannot override a separate risk signal. In another test, a favorable valuation gap plus a hold label permits an allocation, but only up to the 5 percent mandate cap.
+
+The system has limits. It cannot establish a live market price. It cannot prove a cash-flow forecast is correct. It cannot prove an AI statement is true just because it is written clearly. It also cannot demonstrate that the earlier four-ticker Meridian research universe is a complete reserve portfolio.
+
+The recommendation can reverse only if four conditions are met: a refreshed DCF shows at least a 20 percent discount to a current documented price; operating evidence supports the cash-flow assumptions; the validated AI result is hold; and the complete portfolio passes its reserve and mandate checks.
+
+The system should be rejected for decision use if sources cannot be refreshed, the AI guard fails, the system recommends more than the 5 percent cap, or a required portfolio rule cannot be tested.
+
+My committee ask is narrow: approve the temporary zero-percent NVIDIA posture and approve a controlled revision and source-refresh process. Do not approve a new NVIDIA trade based on this system today.

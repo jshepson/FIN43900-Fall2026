@@ -1,11 +1,25 @@
-AI disclosure: I used a guarded generative-AI risk component to classify cited risk evidence, and Codex helped organize implementation and documentation. The analysis and decision are mine. This is educational only, not investment advice.
+AI disclosure: I used a guarded generative-AI risk component to organize and classify cited risk evidence. Codex also helped organize the code and documents. The analysis and decision are mine. This is for education only and is not investment advice.
 
-This capstone combines two earlier systems rather than creating a third unrelated tool. From my NVIDIA DCF work, I reused the five-year FCFF valuation structure. From my Meridian Project 2 work, I reused the mandate-first portfolio approach, including a hard single-company limit and the explicit reserve-universe limitation.
+This video explains how I built my capstone system and how AI is used in it.
 
-The decision question is: should a reserve-portfolio committee add NVIDIA, and is this system ready for decision use? The system's base recommendation is to defer the addition and retain a zero-percent proposed NVIDIA sleeve. It also recommends revising, rather than approving, the system for decision use.
+My project is the Integrated Financial Analysis System. I wanted to connect a company decision to a portfolio decision. Instead of only asking whether NVIDIA looks attractive, I ask whether the evidence is strong enough to put NVIDIA into a portfolio with rules and limits.
 
-The integration is direct. The DCF calculates intrinsic value relative to a reference price. The allocation component receives that DCF gap and a guarded AI risk modifier. A five-percent sleeve is possible only if the DCF shows at least a twenty-percent discount and the risk modifier is hold. Otherwise the allocation is zero. That is a material handoff, not two separate dashboards.
+I reused two earlier course projects. The first was my NVIDIA discounted cash flow, or DCF, work. The DCF estimates value using free cash flow, growth assumptions, WACC, terminal growth, cash, debt, and diluted shares. The second was my Meridian portfolio project. That project focused on portfolio rules, including a maximum company position and a need for reserve-eligible assets.
 
-The AI component is in ai_component.py, request_ai_assessment. It is used for a bounded risk-classification task that ordinary arithmetic code cannot do. Its output must be exact JSON, choose an allowed modifier, use allowed categories, and cite only the supplied evidence IDs. I challenged an initial AI draft that claimed debt-refinancing pressure, because the supplied evidence did not support that claim. I rejected it and used a corrected, cited result. The app has a credential-free manual fallback so a cold reviewer can run it.
+The new system joins those two pieces. The corporate side calculates the DCF value. The investment side receives the DCF result and decides whether a small NVIDIA position is allowed. This matters because a company can look good by itself but still not fit a portfolio's risk rules.
 
-I also prepared tests for the DCF known answer, the AI guard, and two cross-component cases. One is a contradiction: even a favorable valuation gap still produces a zero weight when the AI modifier says reduce. The other demonstrates that favorable inputs can allow only the five-percent mandate cap. The remaining student-owned submission steps are recording the videos, choosing a fresh AI-off changed-input prediction, committing it before execution, and uploading the required links.
+In the base case, the DCF value is 176.67 dollars per share. The reference price is 223.67 dollars. The DCF is therefore about 21 percent below the reference price. The base recommendation is to defer an additional NVIDIA purchase.
+
+The allocation rule is clear. The portfolio allows no more than a 5 percent NVIDIA sleeve. It permits that sleeve only if the DCF shows at least a 20 percent discount to the reference price and the AI risk result says hold. If either one fails, the proposed NVIDIA weight is zero. The DCF output is therefore not just displayed on the page; it is a real input to the allocation decision.
+
+The AI has a narrow role. It does not choose a stock, calculate the DCF, or override the mandate. It reads a short packet of approved evidence and classifies the key risk as hold, review, or reduce. That written classification is work that normal arithmetic code cannot do by itself.
+
+The AI is not trusted automatically. The system checks the AI output before it can influence the allocation. The response must be valid JSON. It must use approved risk categories. It can cite only evidence IDs that I supplied. It has length limits. If the model makes up a source, uses the wrong format, or makes an unsupported claim, the system rejects it.
+
+I challenged one AI response. An early draft claimed NVIDIA had near-term debt-refinancing pressure. I rejected that claim because the evidence packet did not support it. My source showed cash above debt, and I did not provide any evidence about a refinancing problem. I removed the unsupported statement and used a corrected risk summary with approved citations only.
+
+The app uses a saved, validated AI fallback response so a reviewer can run it without an API key. A future Purdue GenAI Studio response would still need to pass the same guard.
+
+I wrote tests for the DCF answer, the AI guard, and the connection between the components. One test proves that an invented evidence ID is rejected. Another starts with a favorable 25 percent valuation gap but keeps the AI label at reduce. The portfolio result remains zero. A final test gives the system both a favorable valuation gap and a hold label. It permits a position, but only up to the 5 percent mandate cap.
+
+My recommendation is to defer an incremental NVIDIA purchase and keep the proposed NVIDIA weight at zero percent. I also recommend revising, rather than approving, the system for decision use. It needs refreshed sources, a full investable portfolio universe, and a documented live AI run before it should support a real committee trade.
