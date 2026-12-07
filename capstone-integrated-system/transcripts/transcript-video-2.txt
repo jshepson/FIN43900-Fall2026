@@ -1,0 +1,13 @@
+AI disclosure: I used a guarded generative-AI risk component to classify cited risk evidence, and Codex helped organize implementation and documentation. The analysis and decision are mine. This is educational only, not investment advice.
+
+This is the technical overview of the Integrated Financial Analysis System. I start it with python3 app.py and open the local address. The app is Python standard library only; it needs no package installation or API key for its base run.
+
+The first panel shows bounded WACC and terminal-growth inputs. The analysis module rejects an invalid Gordon-growth relationship where terminal growth is at or above WACC. The base DCF calculation is a five-year FCFF model reused from my NVIDIA assignment. In the displayed base case it returns 176.67 dollars per share versus the 223.67-dollar reference price.
+
+The integration happens in analysis.py, investment_result. It receives two shared inputs: the corporate valuation gap and the AI decision modifier. The rule is explicit: DCF gap of at least twenty percent and modifier hold are both required before the portfolio can allow the maximum five-percent NVIDIA sleeve. The base case has a negative gap and a reduce modifier, so the app recommends zero percent.
+
+The AI component is ai_component.py. Request_ai_assessment either calls an explicitly configured compatible academic endpoint or uses the frozen manual-protocol JSON. In either case, validate_ai_assessment checks the exact keys, length limits, allowed decision words, allowed categories, and evidence-ID allowlist. An unsupported citation throws an error rather than influencing an allocation.
+
+Now I run python3 -m unittest -v. The first test checks the historical DCF answer. The second proves that an invented evidence ID is rejected. The next test proves the base corporate result becomes a zero portfolio weight. The contradiction test uses a favorable twenty-five-percent valuation gap but a reduce modifier; the system still blocks the sleeve. Finally, a favorable gap plus hold permits exactly five percent, not more. These tests demonstrate both data flow and mandate control.
+
+The visible JSON on the app is also saved in outputs/visible_output.json. The documentation records sources, the as-of boundary, the AI correction, what the system cannot establish, and the pending student-owned locked changed-input record.

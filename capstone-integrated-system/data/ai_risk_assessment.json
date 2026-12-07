@@ -1,0 +1,21 @@
+{
+  "summary": "The DCF reference-price gap and dependence on aggressive FCFF growth support a reduce-level risk modifier; a portfolio decision must also honor the 5% issuer ceiling and unresolved reserve-universe issue.",
+  "decision_modifier": "reduce",
+  "material_risks": [
+    {
+      "category": "valuation",
+      "claim": "Base DCF value is below the stated reference price, so the required valuation margin of safety is not present.",
+      "evidence_ids": ["DCF-1"]
+    },
+    {
+      "category": "growth",
+      "claim": "The valuation depends materially on the five-year FCFF growth assumptions and needs operating evidence at the next review.",
+      "evidence_ids": ["DCF-2"]
+    },
+    {
+      "category": "liquidity",
+      "claim": "The earlier Meridian research universe cannot establish investability because it lacks a reserve-eligible sleeve.",
+      "evidence_ids": ["PORT-2"]
+    }
+  ]
+}

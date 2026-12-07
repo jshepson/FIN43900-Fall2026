@@ -1,0 +1,11 @@
+AI disclosure: I used a guarded generative-AI risk component to classify cited risk evidence, and Codex helped organize implementation and documentation. The analysis and decision are mine. This is educational only, not investment advice.
+
+This capstone combines two earlier systems rather than creating a third unrelated tool. From my NVIDIA DCF work, I reused the five-year FCFF valuation structure. From my Meridian Project 2 work, I reused the mandate-first portfolio approach, including a hard single-company limit and the explicit reserve-universe limitation.
+
+The decision question is: should a reserve-portfolio committee add NVIDIA, and is this system ready for decision use? The system's base recommendation is to defer the addition and retain a zero-percent proposed NVIDIA sleeve. It also recommends revising, rather than approving, the system for decision use.
+
+The integration is direct. The DCF calculates intrinsic value relative to a reference price. The allocation component receives that DCF gap and a guarded AI risk modifier. A five-percent sleeve is possible only if the DCF shows at least a twenty-percent discount and the risk modifier is hold. Otherwise the allocation is zero. That is a material handoff, not two separate dashboards.
+
+The AI component is in ai_component.py, request_ai_assessment. It is used for a bounded risk-classification task that ordinary arithmetic code cannot do. Its output must be exact JSON, choose an allowed modifier, use allowed categories, and cite only the supplied evidence IDs. I challenged an initial AI draft that claimed debt-refinancing pressure, because the supplied evidence did not support that claim. I rejected it and used a corrected, cited result. The app has a credential-free manual fallback so a cold reviewer can run it.
+
+I also prepared tests for the DCF known answer, the AI guard, and two cross-component cases. One is a contradiction: even a favorable valuation gap still produces a zero weight when the AI modifier says reduce. The other demonstrates that favorable inputs can allow only the five-percent mandate cap. The remaining student-owned submission steps are recording the videos, choosing a fresh AI-off changed-input prediction, committing it before execution, and uploading the required links.

@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-09-10 valuation; 2026-10-01 frozen portfolio prices; AI fallback reviewed 2026-12-06",
+  "corporate": {
+    "intrinsic_value_per_share": 176.67,
+    "reference_price": 223.67,
+    "valuation_gap_percent": -21.01,
+    "corporate_action": "DEFER"
+  },
+  "ai_risk_assessment": {
+    "summary": "The DCF reference-price gap and dependence on aggressive FCFF growth support a reduce-level risk modifier; a portfolio decision must also honor the 5% issuer ceiling and unresolved reserve-universe issue.",
+    "decision_modifier": "reduce",
+    "material_risks": [
+      {
+        "category": "valuation",
+        "claim": "Base DCF value is below the stated reference price, so the required valuation margin of safety is not present.",
+        "evidence_ids": ["DCF-1"]
+      },
+      {
+        "category": "growth",
+        "claim": "The valuation depends materially on the five-year FCFF growth assumptions and needs operating evidence at the next review.",
+        "evidence_ids": ["DCF-2"]
+      },
+      {
+        "category": "liquidity",
+        "claim": "The earlier Meridian research universe cannot establish investability because it lacks a reserve-eligible sleeve.",
+        "evidence_ids": ["PORT-2"]
+      }
+    ]
+  },
+  "investment": {
+    "mandate": "Diversified reserve portfolio; 5% maximum single-company sleeve; long-only.",
+    "max_issuer_weight_percent": 5.0,
+    "proposed_nvda_weight_percent": 0.0,
+    "allocation_action": "DO NOT ADD NVDA",
+    "reasons": [
+      "DCF discount is below the required 20% margin of safety.",
+      "Validated AI risk modifier is 'reduce', not 'hold'."
+    ],
+    "cross_component_rule": "DCF gap >= 20% and AI modifier = hold are both required for a 5% sleeve."
+  },
+  "committee_recommendation": {
+    "action": "Defer an incremental NVDA purchase; keep proposed NVDA weight at 0.0%.",
+    "conditions": "Reconsider only if the DCF gap is at least 20%, validated risks are hold-level, and the separate reserve-mandate checks pass.",
+    "system_disposition": "REVISE FOR DECISION USE",
+    "why_system_is_not_approved": "The frozen AI fallback supports a guarded pilot workflow, but a live provider run, current market input refresh, and the complete reserve-eligible investment universe remain outstanding.",
+    "reversal_trigger": "Approve a limited 0%–5% sleeve only after all three stated conditions are evidenced; reject the system if its AI JSON guard fails or it recommends a weight above 5%."
+  }
+}

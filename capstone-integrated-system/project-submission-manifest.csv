@@ -1,0 +1,15 @@
+item,required,location_or_url,title,duration_or_as_of,timestamp_index,access_checked,frozen_or_commit_id,notes
+Repository,yes,https://github.com/jshepson/FIN43900-Fall2026,FIN 43900 capstone repository,2026-12-06,,pending,pending,Grant instructional-team access if repository is private
+Capstone README,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/README.md,Integrated Financial Analysis System README,2026-12-06,,pending,pending,Runnable-start instructions and disclosures
+Visible executed output,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/outputs/visible_output.json,Base decision output,2026-12-06,,pending,pending,Shows as-of boundary inputs and recommendation
+Decision memo,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/docs/decision-memo.md,Decision Memo,2026-12-06,,pending,pending,Attach same Markdown file in Brightspace
+Validation and AI use,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/docs/validation-and-ai-use.md,Validation and AI Use,2026-12-06,,pending,pending,Includes manual protocol and correction
+Locked Changed-Input Record,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/docs/locked-changed-input-record.md,Locked Changed-Input Record,pending,,pending,pending,Student must complete prediction before run and commit separately
+Launch post,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/docs/launch-post.md,Launch post draft,2026-12-06,,pending,pending,About 800 words
+AI component pointer,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/ai_component.py,ai_component.py request_ai_assessment,2026-12-06,,pending,pending,Guard is validate_ai_assessment
+Video 1,yes,[REPLACE_WITH_YOUTUBE_URL],How I built it with AI,<=6:00,[add timestamps],pending,,Face on camera, Unlisted/Public, transcripts enabled
+Transcript Video 1,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/transcripts/transcript-video-1.txt,Video 1 transcript,2026-12-06,,pending,pending,Update if spoken words differ
+Video 2,yes,[REPLACE_WITH_YOUTUBE_URL],Technical overview,<=10:00,[add timestamps],pending,,Face on camera, Unlisted/Public, transcripts enabled
+Transcript Video 2,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/transcripts/transcript-video-2.txt,Video 2 transcript,2026-12-06,,pending,pending,Update if spoken words differ
+Video 3,yes,[REPLACE_WITH_YOUTUBE_URL],Committee presentation,<=8:00,0:00 running app,pending,,Face on camera; must open with live app
+Transcript Video 3,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/transcripts/transcript-video-3.txt,Video 3 transcript,2026-12-06,,pending,pending,Update if spoken words differ

@@ -1,0 +1,15 @@
+AI disclosure: I used a guarded generative-AI risk component to classify cited risk evidence, and Codex helped organize implementation and documentation. The analysis and decision are mine. This is educational only, not investment advice.
+
+[Begin while the running app is visible.]
+
+This is the Integrated Financial Analysis System running live. My committee recommendation is to defer an incremental NVIDIA purchase and keep the proposed NVIDIA sleeve at zero percent. My second recommendation is to revise, rather than approve, the system for decision use.
+
+The corporate component shown here is a five-year FCFF DCF. Its frozen base case produces 176.67 dollars per share against a 223.67-dollar reference price, so the valuation gap is negative 21.01 percent. That does not meet the system's required twenty-percent margin of safety.
+
+The investment component does not merely display that number. It accepts the DCF gap as an input and applies a five-percent maximum single-company sleeve. To permit any sleeve, it requires a DCF gap of at least positive twenty percent and an AI risk modifier of hold.
+
+Here is the guarded AI component. It classifies only supplied evidence and displays reduce. Its JSON must pass exact validation for structure, vocabulary, and citations before it can affect the allocation. I rejected an unsupported initial claim about debt refinancing and retained a corrected cited assessment. Because the valuation condition fails and the validated modifier is reduce, the resulting allocation remains zero.
+
+The system cannot establish a live price, forecast NVIDIA cash flows, prove a language model's facts beyond its evidence checks, or demonstrate full reserve-portfolio feasibility. The earlier Meridian research universe lacked a reserve-eligible sleeve, which is why that constraint remains visible rather than being silently relaxed.
+
+The action reverses only if four conditions are evidenced: a refreshed DCF shows at least a twenty-percent discount to a current documented price; operating evidence supports the cash-flow assumptions; the guarded AI assessment is hold; and the actual portfolio passes reserve and other mandate requirements. The system should be rejected for decision use if its AI guard fails, sources cannot be refreshed, or it recommends more than the five-percent cap. The committee ask today is to approve the zero-percent temporary posture and authorize a controlled system revision and source refresh—not a trade.
