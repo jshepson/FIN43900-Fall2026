@@ -8,6 +8,10 @@ dates, points, and submissions. If this repo and Brightspace ever seem to
 disagree about a requirement, Brightspace governs and the difference is a
 bug worth reporting.
 
+## Josiah Shepson's capstone
+
+The runnable capstone system, decision memo, validation record, visible output, and video scripts are in [capstone-integrated-system](capstone-integrated-system/). Start with its [README](capstone-integrated-system/README.md).
+
 ## Weeks
 
 - [Start Here](lessons/week-00/)

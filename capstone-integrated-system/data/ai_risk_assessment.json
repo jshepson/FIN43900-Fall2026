@@ -1,5 +1,5 @@
 {
-  "summary": "The DCF reference-price gap and dependence on aggressive FCFF growth support a reduce-level risk modifier; a portfolio decision must also honor the 5% issuer ceiling and unresolved reserve-universe issue.",
+  "summary": "The DCF reference-price gap and dependence on aggressive FCFF growth support a reduce-level risk modifier; the inherited classroom universe is not evidence of portfolio suitability.",
   "decision_modifier": "reduce",
   "material_risks": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "category": "liquidity",
-      "claim": "The earlier Meridian research universe cannot establish investability because it lacks a reserve-eligible sleeve.",
+      "claim": "The earlier all-equity classroom universe was inherited, not committee-selected, and is excluded from this capstone allocation calculation.",
       "evidence_ids": ["PORT-2"]
     }
   ]

@@ -26,7 +26,7 @@ def build_prompt() -> str:
 Evidence: DCF-1 = base DCF $176.67/share vs reference price $223.67 on 2026-09-10.
 DCF-2 = value depends materially on five-year FCFF growth assumptions.
 PORT-1 = mandate caps any single-company sleeve at 5%.
-PORT-2 = prior Meridian model lacks a reserve-eligible sleeve; do not claim it is investable.
+PORT-2 = the prior all-equity classroom universe was inherited, not selected by this committee; it is excluded from this capstone's allocation calculation and cannot establish portfolio suitability.
 Do not invent facts, prices, dates, debt issues, or sources."""
 
 

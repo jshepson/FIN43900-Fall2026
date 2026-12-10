@@ -1,8 +1,9 @@
 """Integrated corporate valuation and investment-allocation decision engine.
 
-Reuses the cash-flow valuation structure from the NVIDIA DCF work and the
-mandate-first allocation approach from the Meridian Project 2 work.  All inputs
-are frozen for reproducibility; this module does not fetch market data.
+I reuse the cash-flow valuation structure from my NVIDIA DCF work and the
+issuer-cap control from my Meridian Project 2 work. The prior all-equity
+classroom universe is not used to calculate this capstone allocation: it was
+inherited, not selected by this committee, and cannot prove suitability.
 """
 from __future__ import annotations
 
@@ -71,7 +72,7 @@ def investment_result(corporate: dict[str, Any], ai: dict[str, Any]) -> dict[str
     if not reasons:
         reasons.append("Both the valuation and validated-risk conditions clear the sleeve gate.")
     return {
-        "mandate": "Diversified reserve portfolio; 5% maximum single-company sleeve; long-only.",
+        "mandate": "Illustrative diversified-portfolio issuer-sleeve policy: 5% maximum single-company sleeve; long-only.",
         "max_issuer_weight_percent": 5.0,
         "proposed_nvda_weight_percent": proposed_weight * 100,
         "allocation_action": "DO NOT ADD NVDA" if proposed_weight == 0 else "ALLOW UP TO 5% NVDA",
@@ -91,9 +92,9 @@ def decision_bundle(inputs: ValuationInputs, ai: dict[str, Any]) -> dict[str, An
         "investment": investment,
         "committee_recommendation": {
             "action": "Defer an incremental NVDA purchase; keep proposed NVDA weight at 0.0%.",
-            "conditions": "Reconsider only if the DCF gap is at least 20%, validated risks are hold-level, and the separate reserve-mandate checks pass.",
+            "conditions": "Reconsider only if the DCF gap is at least 20%, validated risks are hold-level, and the committee separately verifies portfolio suitability.",
             "system_disposition": system_status,
-            "why_system_is_not_approved": "The frozen AI fallback supports a guarded pilot workflow, but a live provider run, current market input refresh, and the complete reserve-eligible investment universe remain outstanding.",
+            "why_system_is_not_approved": "The frozen AI fallback supports a guarded pilot workflow, but a live provider run, current market input refresh, and a committee-defined portfolio mandate and universe remain outstanding.",
             "reversal_trigger": "Approve a limited 0%–5% sleeve only after all three stated conditions are evidenced; reject the system if its AI JSON guard fails or it recommends a weight above 5%.",
         },
     }

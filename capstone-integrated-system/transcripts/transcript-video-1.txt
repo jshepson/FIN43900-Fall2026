@@ -6,6 +6,8 @@ My project is the Integrated Financial Analysis System. I wanted to connect a co
 
 I reused two earlier course projects. The first was my NVIDIA discounted cash flow, or DCF, work. The DCF estimates value using free cash flow, growth assumptions, WACC, terminal growth, cash, debt, and diluted shares. The second was my Meridian portfolio project. That project focused on portfolio rules, including a maximum company position and a need for reserve-eligible assets.
 
+My thinking changed after Project 2. I had inherited an all-equity QQQ, SPY, NVDA, and VOO classroom universe. I did not choose that universe for a real reserve committee, and it could not prove a real portfolio was suitable. I also learned that treating a shift between overlapping SPY and VOO positions as major instability was not enough without a meaningful overlap test. In this capstone, I do not use that inherited price universe, its window-shift result, or its classroom return floor to prove the recommendation. I use only the reusable issuer-cap idea and make the remaining portfolio requirements explicit.
+
 The new system joins those two pieces. The corporate side calculates the DCF value. The investment side receives the DCF result and decides whether a small NVIDIA position is allowed. This matters because a company can look good by itself but still not fit a portfolio's risk rules.
 
 In the base case, the DCF value is 176.67 dollars per share. The reference price is 223.67 dollars. The DCF is therefore about 21 percent below the reference price. The base recommendation is to defer an additional NVIDIA purchase.
@@ -16,9 +18,9 @@ The AI has a narrow role. It does not choose a stock, calculate the DCF, or over
 
 The AI is not trusted automatically. The system checks the AI output before it can influence the allocation. The response must be valid JSON. It must use approved risk categories. It can cite only evidence IDs that I supplied. It has length limits. If the model makes up a source, uses the wrong format, or makes an unsupported claim, the system rejects it.
 
-I challenged one AI response. An early draft claimed NVIDIA had near-term debt-refinancing pressure. I rejected that claim because the evidence packet did not support it. My source showed cash above debt, and I did not provide any evidence about a refinancing problem. I removed the unsupported statement and used a corrected risk summary with approved citations only.
+I will challenge the AI output before final submission. For example, if it claims debt-refinancing pressure without a supplied evidence ID, I will reject that claim rather than treat it as fact. I will save the exact prompt, raw output, provider/model/version, and my correction. The system's validator also rejects unsupported evidence IDs automatically.
 
-The app uses a saved, validated AI fallback response so a reviewer can run it without an API key. A future Purdue GenAI Studio response would still need to pass the same guard.
+The app uses a structured demonstration fallback so a reviewer can run it without an API key. Before final submission, I will save and compare two genuinely independent AI-system responses to the same prompt. Any future Purdue GenAI Studio response will still need to pass the same guard.
 
 I wrote tests for the DCF answer, the AI guard, and the connection between the components. One test proves that an invented evidence ID is rejected. Another starts with a favorable 25 percent valuation gap but keeps the AI label at reduce. The portfolio result remains zero. A final test gives the system both a favorable valuation gap and a hold label. It permits a position, but only up to the 5 percent mandate cap.
 

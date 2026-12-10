@@ -22,13 +22,13 @@ In the current base case, the DCF condition fails. The valuation gap is negative
 
 The AI component has a limited job. It reads only a small, approved evidence packet and classifies the risk as hold, review, or reduce. It does not choose a stock, calculate value, or override the mandate. Before its output can be used, it must pass several checks. It has to be valid JSON. It must use only allowed risk labels and categories. It can cite only evidence IDs that I provided.
 
-The displayed AI output is reduce. It points to the DCF being below the reference price, the dependence on free-cash-flow growth assumptions, and the fact that the earlier Meridian research universe did not include a reserve-eligible sleeve. That last point matters because a favorable company analysis cannot fix a missing portfolio reserve requirement.
+The displayed AI output is a guarded demonstration fallback with the modifier reduce. Before final submission, I will preserve two independent provider outputs and document my comparison. The model can never replace source review: a favorable company analysis cannot prove that an inherited classroom universe is suitable for a real portfolio.
 
 I challenged the AI during development. An early response claimed that NVIDIA had debt-refinancing pressure. I rejected that claim because it was not supported by the evidence I provided. The corrected result uses only approved, cited evidence. This is why the system uses AI as a controlled reviewer, not as an automatic decision maker.
 
 The system includes a cross-component test. In that test, the company gets a favorable 25 percent valuation discount, but the AI label remains reduce. The result is still zero percent. This proves a positive valuation alone cannot override a separate risk signal. In another test, a favorable valuation gap plus a hold label permits an allocation, but only up to the 5 percent mandate cap.
 
-The system has limits. It cannot establish a live market price. It cannot prove a cash-flow forecast is correct. It cannot prove an AI statement is true just because it is written clearly. It also cannot demonstrate that the earlier four-ticker Meridian research universe is a complete reserve portfolio.
+The system has limits. It cannot establish a live market price. It cannot prove a cash-flow forecast is correct. It cannot prove an AI statement is true just because it is written clearly. It cannot demonstrate that the inherited four-ticker classroom universe is a complete committee portfolio, because I did not choose or justify that universe.
 
 The recommendation can reverse only if four conditions are met: a refreshed DCF shows at least a 20 percent discount to a current documented price; operating evidence supports the cash-flow assumptions; the validated AI result is hold; and the complete portfolio passes its reserve and mandate checks.
 

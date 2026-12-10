@@ -4,7 +4,7 @@
 
 ## Committee recommendation
 
-**Action:** Defer an incremental NVIDIA (NVDA) purchase and retain a proposed NVDA sleeve of **0.0%**. Reconsider only if the DCF shows at least a 20% discount to a refreshed reference price, the guarded AI risk result is `hold`, and the separate reserve-mandate review passes.
+**Action:** Defer an incremental NVIDIA (NVDA) purchase and retain a proposed NVDA sleeve of **0.0%**. Reconsider only if the DCF shows at least a 20% discount to a refreshed reference price, the guarded AI risk result is `hold`, and I separately document that the committee's actual portfolio mandate and investable universe permit the sleeve.
 
 **System disposition:** **Revise for decision use.** The calculation and guards are usable as a controlled pilot, but the system cannot establish a current price, forecast accuracy, or full portfolio feasibility from the frozen classroom universe.
 
@@ -28,7 +28,11 @@ python3 -c 'import json; from ai_component import load_validated_fallback; from 
 
 ## What is integrated
 
-The corporate component reuses the five-year FCFF DCF structure from [the NVIDIA DCF assignment](../assignments/week-03-dcf/NVIDIA_DCF.md) and its underlying [root calculation](../dcf.py). The investment component reuses the mandate-first, maximum-issuer-weight reasoning and frozen-data limitations from [Project 2's Meridian app](../project-2-submission/app.py).
+The corporate component reuses the five-year FCFF DCF structure from [the NVIDIA DCF assignment](../assignments/week-03-dcf/NVIDIA_DCF.md) and its underlying [root calculation](../dcf.py). The investment component reuses the mandate-first, maximum-issuer-weight reasoning from [Project 2's Meridian app](../project-2-submission/app.py).
+
+### Important Project 2 repair
+
+I inherited the QQQ/SPY/NVDA/VOO all-equity classroom universe in Project 2; I did **not** choose it for a reserve mandate, and it cannot establish that a real committee portfolio is suitable. I do not use its historical price file, its SPY/VOO window shift, or its 6.5% classroom return floor in this capstone calculation. The capstone's investment decision is narrower and explicit: an illustrative, committee-defined portfolio may never exceed a 5% NVDA issuer sleeve, and this system proposes 0% unless the corporate valuation and guarded risk conditions both clear. A complete mandate, a justified investable universe, benchmark comparison, and net objective are separate approval requirements.
 
 The link is load-bearing: `analysis.investment_result()` receives the corporate DCF gap plus `ai_component.request_ai_assessment()`'s validated modifier. It permits a 5% sleeve only when the DCF gap is at least 20% and the modifier is `hold`; otherwise it returns 0%. The base case is 0% because the DCF gap is negative and the AI modifier is `reduce`.
 
@@ -49,6 +53,6 @@ The base app uses the validated manual-protocol fallback at `data/ai_risk_assess
 - `docs/` — decision memo, source/validation/AI record, locked changed-input template, launch post, and reuse record.
 - `transcripts/` — recording-ready scripts; replace the bracketed video URLs in the submission manifest after upload.
 
-## Honest submission steps still owned by the student
+## Final submission evidence I must personally create
 
-Record the three face-on-camera videos, upload them as Unlisted/Public YouTube videos, enable and correct captions, check links while logged out, and enter their URLs/durations in `../capstone-submission-links/README.md`. Before using the Locked Changed-Input Record, write your own AI-off prediction, commit it, run the test, then append the result and commit it separately. Do not claim those actions occurred until you personally perform them.
+I will record the three face-on-camera videos, upload them as Unlisted/Public YouTube videos, enable and correct captions, check links while logged out, and enter their URLs/durations in `../capstone-submission-links/README.md`. Before using the Locked Changed-Input Record, I will write my own AI-off prediction, commit it, run the test, then append the result and commit it separately. I will also document two genuinely independent AI-system outputs and my comparison before claiming that requirement is complete.
