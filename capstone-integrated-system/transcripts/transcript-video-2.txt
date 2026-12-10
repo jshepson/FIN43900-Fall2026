@@ -2,11 +2,11 @@ AI disclosure: I used a guarded generative-AI risk component to organize and cla
 
 This is the technical overview of my Integrated Financial Analysis System. I will show how to run the app, where the important code is, how the AI guard works, and how the tests show that the corporate and investment components are connected.
 
-*[Screen: Terminal — do not read]*
+*[Screen: Terminal; run `python3 app.py` — do not read]*
 
 I begin in the capstone-integrated-system folder. The app uses Python 3.10 or newer and only the standard library. For the base run, no package install, API key, or network connection is needed. I run `python3 app.py`. The app starts at `http://127.0.0.1:8000`, which I open in a browser.
 
-*[Screen: running app — do not read]*
+*[Screen: browser app at WACC 10% and terminal growth 3% — do not read]*
 
 At the top, the app shows the AI disclosure and education-only disclaimer. It also shows the as-of boundary. The DCF inputs use the earlier NVIDIA work from September 2026. The app does not download live market data, so the reviewer can see exactly what information the decision uses. I do not use the old Project 2 price file in this capstone allocation calculation.
 
@@ -28,7 +28,7 @@ Next I show `ai_component.py`. The named AI function is `request_ai_assessment`.
 
 The real control is `validate_ai_assessment`. It checks the exact JSON fields, the allowed labels, allowed categories, text length, and the evidence-ID allowlist. If the response includes an invented source, it is rejected. I show the test that submits an invented ID called MADE-UP and confirms that the validator raises an error. The app shows a structured demonstration result with the modifier reduce. That label is one reason the allocation stays at zero percent.
 
-*[Screen: Terminal, tests passing — do not read]*
+*[Screen: second Terminal; run `python3 -m unittest -v` — do not read]*
 
 I then open a second Terminal window and run `python3 -m unittest -v`. The first test checks the known DCF answer. The second shows that unsupported evidence is rejected. The base integration test checks that the negative DCF gap and reduce label produce a zero weight.
 
