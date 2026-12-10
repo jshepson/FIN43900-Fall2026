@@ -4,7 +4,7 @@ This is the technical overview of my Integrated Financial Analysis System. I wil
 
 *[Screen: Terminal — do not read]*
 
-I begin in the capstone-integrated-system folder. The app uses Python 3.10 or newer and only the standard library. For the base run, no package install, API key, or network connection is needed. First I run `python3 -m unittest -v`. Then I run `python3 app.py`. The app starts at `http://127.0.0.1:8000`, which I open in a browser.
+I begin in the capstone-integrated-system folder. The app uses Python 3.10 or newer and only the standard library. For the base run, no package install, API key, or network connection is needed. I run `python3 app.py`. The app starts at `http://127.0.0.1:8000`, which I open in a browser.
 
 *[Screen: running app — do not read]*
 
@@ -30,8 +30,12 @@ The real control is `validate_ai_assessment`. It checks the exact JSON fields, t
 
 *[Screen: Terminal, tests passing — do not read]*
 
-I then run the tests in the terminal. The first test checks the known DCF answer. The second shows that unsupported evidence is rejected. The base integration test checks that the negative DCF gap and reduce label produce a zero weight.
+I then open a second Terminal window and run `python3 -m unittest -v`. The first test checks the known DCF answer. The second shows that unsupported evidence is rejected. The base integration test checks that the negative DCF gap and reduce label produce a zero weight.
 
 *[Screen: wacc-sensitivity-observation.md — do not read]*
 
-The cross-component test creates a hypothetical positive 25 percent DCF gap while keeping the AI label at reduce. The system still returns zero percent. This proves a positive valuation input cannot override a separate risk input. The final test uses the positive gap and a hold label. It allows a position, but stops at the 5 percent cap. I also ran an ordinary WACC sensitivity from 10 percent to 7 percent: intrinsic value increased from 176.67 dollars to 315.17 dollars, but the proposed weight stayed at zero because the displayed modifier stayed reduce. The visible output and documentation record the sources, tests, limits, and that observation.
+The cross-component test creates a hypothetical positive 25 percent DCF gap while keeping the AI label at reduce. The system still returns zero percent. This proves a positive valuation input cannot override a separate risk input. The final test uses the positive gap and a hold label. It allows a position, but stops at the 5 percent cap. I also ran an ordinary WACC sensitivity from 10 percent to 7 percent: intrinsic value increased from 176.67 dollars to 315.17 dollars, but the proposed weight stayed at zero because the displayed modifier stayed reduce.
+
+*[Screen: visible_output.json — do not read]*
+
+I finish by showing the visible executed output. The documentation records the source boundary, tests, limits, WACC sensitivity observation, and the remaining evidence I must complete before final submission.
