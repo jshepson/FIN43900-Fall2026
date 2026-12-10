@@ -32,4 +32,6 @@ The real control is `validate_ai_assessment`. It checks the exact JSON fields, t
 
 I then run the tests in the terminal. The first test checks the known DCF answer. The second shows that unsupported evidence is rejected. The base integration test checks that the negative DCF gap and reduce label produce a zero weight.
 
+*[Screen: wacc-sensitivity-observation.md — do not read]*
+
 The cross-component test creates a hypothetical positive 25 percent DCF gap while keeping the AI label at reduce. The system still returns zero percent. This proves a positive valuation input cannot override a separate risk input. The final test uses the positive gap and a hold label. It allows a position, but stops at the 5 percent cap. I also ran an ordinary WACC sensitivity from 10 percent to 7 percent: intrinsic value increased from 176.67 dollars to 315.17 dollars, but the proposed weight stayed at zero because the displayed modifier stayed reduce. The visible output and documentation record the sources, tests, limits, and that observation.
