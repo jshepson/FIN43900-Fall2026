@@ -2,17 +2,25 @@ AI disclosure: I used a guarded generative-AI risk component to organize and cla
 
 This video explains how I built my capstone system and how AI is used in it.
 
+*[Screen: app home page — do not read]*
+
 My project is the Integrated Financial Analysis System. I wanted to connect a company decision to a portfolio decision. Instead of only asking whether NVIDIA looks attractive, I ask whether the evidence is strong enough to put NVIDIA into a portfolio with rules and limits.
+
+*[Screen: reuse-and-provenance.md — do not read]*
 
 I reused two earlier course projects. The first was my NVIDIA discounted cash flow, or DCF, work. The DCF estimates value using free cash flow, growth assumptions, WACC, terminal growth, cash, debt, and diluted shares. The second was my Meridian portfolio project. That project focused on portfolio rules, including a maximum company position and a need for reserve-eligible assets.
 
 My thinking changed after Project 2. I had inherited an all-equity QQQ, SPY, NVDA, and VOO classroom universe. I did not choose that universe for a real reserve committee, and it could not prove a real portfolio was suitable. I also learned that treating a shift between overlapping SPY and VOO positions as major instability was not enough without a meaningful overlap test. In this capstone, I do not use that inherited price universe, its window-shift result, or its classroom return floor to prove the recommendation. I use only the reusable issuer-cap idea and make the remaining portfolio requirements explicit.
+
+*[Screen: app DCF and allocation tables — do not read]*
 
 The new system joins those two pieces. The corporate side calculates the DCF value. The investment side receives the DCF result and decides whether a small NVIDIA position is allowed. This matters because a company can look good by itself but still not fit a portfolio's risk rules.
 
 In the base case, the DCF value is 176.67 dollars per share. The reference price is 223.67 dollars. The DCF is therefore about 21 percent below the reference price. The base recommendation is to defer an additional NVIDIA purchase.
 
 The allocation rule is clear. The portfolio allows no more than a 5 percent NVIDIA sleeve. It permits that sleeve only if the DCF shows at least a 20 percent discount to the reference price and the AI risk result says hold. If either one fails, the proposed NVIDIA weight is zero. The DCF output is therefore not just displayed on the page; it is a real input to the allocation decision.
+
+*[Screen: ai_component.py — do not read]*
 
 The AI has a narrow role. It does not choose a stock, calculate the DCF, or override the mandate. It reads a short packet of approved evidence and classifies the key risk as hold, review, or reduce. That written classification is work that normal arithmetic code cannot do by itself.
 
@@ -21,6 +29,8 @@ The AI is not trusted automatically. The system checks the AI output before it c
 Before final submission, I will run the exact same prompt through two independent AI systems. I will save each exact prompt and raw output, record the provider, model or version, and date, then compare the risk label and evidence citations. If either system makes a claim that is not supported by the supplied evidence IDs, I will reject or correct it and preserve that record. The system's validator also rejects unsupported evidence IDs automatically.
 
 The app uses a structured demonstration fallback so a reviewer can run it without an API key. I label it as a demonstration rather than pretending it is a live provider response. Any future Purdue GenAI Studio response will still need to pass the same guard.
+
+*[Screen: Terminal, passing tests — do not read]*
 
 I wrote tests for the DCF answer, the AI guard, and the connection between the components. One test proves that an invented evidence ID is rejected. Another starts with a favorable 25 percent valuation gap but keeps the AI label at reduce. The portfolio result remains zero. A final test gives the system both a favorable valuation gap and a hold label. It permits a position, but only up to the 5 percent mandate cap.
 
