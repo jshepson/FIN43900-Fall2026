@@ -22,6 +22,7 @@
 | Cross-component contradiction | Favorable +25% DCF gap but `reduce` modifier must still block sleeve | Pass; 0% | `test_system.py:test_cross_component_contradiction_blocks_sleeve` |
 | Mandate cap | Favorable +25% gap plus `hold` can permit no more than 5% | Pass; 5% exactly | `test_system.py:test_favorable_shared_inputs_allow_only_the_mandate_cap` |
 | Invalid valuation input | Terminal growth ≥ WACC must not enter DCF | App restores base terminal growth; calculation function raises if called directly | `analysis.dcf_value_per_share` and UI guard |
+| WACC sensitivity (ordinary run, not Locked Record) | Change WACC from 10.0% to 7.0%, holding terminal growth at 3.0% | Intrinsic value moved from $176.67 to $315.17; DCF gap moved from −21.01% to +40.91%; corporate action moved from DEFER to CONSIDER; proposed NVDA weight remained 0.0% because the displayed modifier remained `reduce` | [wacc-sensitivity-observation.md](wacc-sensitivity-observation.md) |
 | Cold run | Stranger runs tests then `python3 app.py` with no package/API | Pass in local workspace; repeat from a clean environment before final submission | README command and `outputs/cold-run.md` |
 
 ## Load-bearing AI component
