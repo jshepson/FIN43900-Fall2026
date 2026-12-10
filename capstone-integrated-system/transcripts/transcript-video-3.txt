@@ -1,7 +1,5 @@
 AI disclosure: I used a guarded generative-AI risk component to organize and classify cited risk evidence. Codex also helped organize the code and documents. The analysis and decision are mine. This is for education only and is not investment advice.
 
-[Start this video with the app already running and visible on screen. Keep your face visible in the camera view.]
-
 Good afternoon. This is my Integrated Financial Analysis System running live. I have two recommendations for the committee.
 
 First, defer an incremental NVIDIA purchase and keep the proposed NVIDIA sleeve at zero percent today.
@@ -22,15 +20,15 @@ In the current base case, the DCF condition fails. The valuation gap is negative
 
 The AI component has a limited job. It reads only a small, approved evidence packet and classifies the risk as hold, review, or reduce. It does not choose a stock, calculate value, or override the mandate. Before its output can be used, it must pass several checks. It has to be valid JSON. It must use only allowed risk labels and categories. It can cite only evidence IDs that I provided.
 
-The displayed AI output is a guarded demonstration fallback with the modifier reduce. Before final submission, I will preserve two independent provider outputs and document my comparison. The model can never replace source review: a favorable company analysis cannot prove that an inherited classroom universe is suitable for a real portfolio.
+The displayed AI output is a guarded demonstration fallback with the modifier reduce. I checked the guard by sending it an invented evidence ID in the test suite. The validator rejected that output. Before final submission, I will preserve two independent provider outputs, document the prompt, outputs, model/version, and dates, and explain which output I keep, change, or reject. The model can never replace source review: a favorable company analysis cannot prove that an inherited classroom universe is suitable for a real portfolio.
 
-I challenged the AI during development. An early response claimed that NVIDIA had debt-refinancing pressure. I rejected that claim because it was not supported by the evidence I provided. The corrected result uses only approved, cited evidence. This is why the system uses AI as a controlled reviewer, not as an automatic decision maker.
+I also ran an ordinary WACC sensitivity in the app. I changed WACC from 10 percent to 7 percent while holding terminal growth at 3 percent. Intrinsic value increased from 176.67 dollars to 315.17 dollars, and the valuation gap moved from negative 21.01 percent to positive 40.91 percent. The corporate action changed from defer to consider. But the proposed NVIDIA allocation stayed at zero percent because the modifier was still reduce. This is a real example of the corporate component improving while the investment gate still stops the allocation.
 
 The system includes a cross-component test. In that test, the company gets a favorable 25 percent valuation discount, but the AI label remains reduce. The result is still zero percent. This proves a positive valuation alone cannot override a separate risk signal. In another test, a favorable valuation gap plus a hold label permits an allocation, but only up to the 5 percent mandate cap.
 
 The system has limits. It cannot establish a live market price. It cannot prove a cash-flow forecast is correct. It cannot prove an AI statement is true just because it is written clearly. It cannot demonstrate that the inherited four-ticker classroom universe is a complete committee portfolio, because I did not choose or justify that universe.
 
-The recommendation can reverse only if four conditions are met: a refreshed DCF shows at least a 20 percent discount to a current documented price; operating evidence supports the cash-flow assumptions; the validated AI result is hold; and the complete portfolio passes its reserve and mandate checks.
+The recommendation can reverse only if four conditions are met: a refreshed DCF shows at least a 20 percent discount to a current documented price; operating evidence supports the cash-flow assumptions; the validated AI result is hold; and I document the actual committee mandate, justified investable universe, benchmark, net objective, and liquidity constraints.
 
 The system should be rejected for decision use if sources cannot be refreshed, the AI guard fails, the system recommends more than the 5 percent cap, or a required portfolio rule cannot be tested.
 
