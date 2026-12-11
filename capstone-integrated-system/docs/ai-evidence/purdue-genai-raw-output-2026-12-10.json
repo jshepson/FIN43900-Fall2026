@@ -1,0 +1,21 @@
+{
+  "summary": "DCF analysis suggests a significant undervaluation relative to the 2026-09-10 reference price, though value is highly sensitive to FCFF growth assumptions. Portfolio mandate constraints regarding single-company exposure must be observed.",
+  "decision_modifier": "review",
+  "material_risks": [
+    {
+      "category": "valuation",
+      "claim": "DCF value of $176.67 is significantly below the reference price of $223.67, with sensitivity to five-year FCFF growth assumptions.",
+      "evidence_ids": ["DCF-1", "DCF-2"]
+    },
+    {
+      "category": "concentration",
+      "claim": "Mandate restricts any single-company sleeve to a maximum of 5%.",
+      "evidence_ids": ["PORT-1"]
+    },
+    {
+      "category": "governance",
+      "claim": "Prior all-equity classroom universe was inherited and excluded from capstone allocation calculation/suitability.",
+      "evidence_ids": ["PORT-2"]
+    }
+  ]
+}

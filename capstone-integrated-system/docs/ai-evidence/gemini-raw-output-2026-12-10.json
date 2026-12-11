@@ -1,0 +1,26 @@
+{
+  "summary": "Base DCF of $176.67/share sits below the $223.67 reference price and depends heavily on five-year FCFF growth assumptions. Position sizing is capped at 5%, and the inherited universe is excluded from allocation calculations and cannot establish suitability.",
+  "decision_modifier": "reduce",
+  "material_risks": [
+    {
+      "category": "valuation",
+      "claim": "Base DCF of $176.67/share is below the $223.67 reference price as of 2026-09-10.",
+      "evidence_ids": ["DCF-1"]
+    },
+    {
+      "category": "model_sensitivity",
+      "claim": "Valuation depends materially on five-year FCFF growth assumptions.",
+      "evidence_ids": ["DCF-2"]
+    },
+    {
+      "category": "concentration",
+      "claim": "Portfolio mandate restricts any single-company sleeve to a maximum of 5%.",
+      "evidence_ids": ["PORT-1"]
+    },
+    {
+      "category": "suitability",
+      "claim": "Inherited all-equity universe is excluded from allocation calculations and cannot establish portfolio suitability.",
+      "evidence_ids": ["PORT-2"]
+    }
+  ]
+}

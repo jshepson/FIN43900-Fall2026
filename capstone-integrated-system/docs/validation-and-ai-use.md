@@ -37,21 +37,21 @@ No Purdue credential is committed. The app is deliberately runnable with its man
 
 **Exact prompt:** the complete string returned by `ai_component.build_prompt()` (also visible in source). It supplies only DCF-1, DCF-2, PORT-1, and PORT-2 and requires exact JSON.
 
-**Fallback output used for the runnable demonstration:** the exact JSON in `data/ai_risk_assessment.json`. It is a structured demonstration fallback, not proof that a particular external provider was called. I will replace it with the preserved output from my actual provider/manual run before claiming the AI-evidence requirement is complete.
+**Validated decision artifact used by the runnable app:** `data/ai_risk_assessment.json`. I manually corrected the provider outputs below into the app's limited schema; the app validates that final JSON before it can reach the allocation gate. I preserved the raw provider outputs rather than presenting the corrected JSON as a verbatim provider response.
 
-**Required challenge/correction:** I will preserve one actual provider output that makes an unsupported claim or fails the guard. I will record why I rejected or corrected it, then save the corrected output and the validation result. I will not claim this was done until the evidence is in the repository.
+**Challenge/correction completed:** Gemini returned four risks and unsupported category names `model_sensitivity` and `suitability`; the validator permits only one to three risks and its allowlist does not include those names. Purdue GenAI Studio returned unsupported category `governance` and described a DCF value below the reference price as “undervaluation,” which I did not accept as a supported interpretation. I rejected both raw responses for direct decision use. I retained only their bounded issues after manually correcting the final decision artifact into the accepted `valuation`, `growth`, and `liquidity` schema used by the app.
 
 | Tool / model surface | Date | Material task | Exact output / prompt record | Independent check and disposition |
 |---|---|---|---|---|
-| Codex, model/version shown in my interface: **[I will enter before final submission]** | 2026-12-06 | Code and document organization | Prompt/response location: **[I will enter]** | I reviewed code, ran tests, and revised unsupported claims; this tool did not determine the investment decision |
-| Independent system 1: **[provider/model/version]** | **[date]** | Bounded risk classification | **[link to saved prompt and raw output]** | **[my validation and keep/change/reject decision]** |
-| Independent system 2: **[provider/model/version]** | **[date]** | Same bounded risk classification | **[link to saved prompt and raw output]** | **[my validation and keep/change/reject decision]** |
+| Codex, model/version shown in my interface: not recorded | 2026-12-06 | Code and document organization | This chat/workspace | I reviewed code, ran tests, and revised unsupported claims; this tool did not determine the investment decision |
+| Google Gemini; model/version not displayed or recorded | 2026-12-10, 7:18 PM local time | Bounded risk classification using the exact prompt above | [Raw Gemini output](ai-evidence/gemini-raw-output-2026-12-10.json) | Rejected for direct use: four risks exceed the 1–3 limit; `model_sensitivity` and `suitability` fail the category allowlist |
+| Purdue GenAI Studio; model/version not displayed or recorded | 2026-12-10, 7:20 PM local time | Same bounded risk classification prompt | [Raw Purdue GenAI output](ai-evidence/purdue-genai-raw-output-2026-12-10.json) | Rejected for direct use: `governance` fails the category allowlist; I did not accept its “undervaluation” phrasing without support |
 
 ### Independent-system comparison and reflection
 
-Before final submission, I will run the same exact prompt through two genuinely independent systems, save both raw outputs, and compare: (1) modifier, (2) every cited evidence ID, (3) unsupported claims, and (4) whether the validator accepts each output. I will state which, if either, I used. I will not label two drafts from the same provider as independent systems.
+I ran the same exact prompt through two genuinely independent systems. Gemini returned `reduce`; Purdue GenAI Studio returned `review`. Neither raw output passed the validator, so neither directly determined the decision. I compared their modifiers, cited IDs, unsupported categories, number of risks, and unsupported interpretation. The manually corrected JSON in `data/ai_risk_assessment.json` is the only AI-derived artifact accepted by the app's guard.
 
-My reflection will state what AI did well—for example, concise organization of bounded evidence—and where it struggled—for example, unsupported inferences, vague claims, or failure to follow the required JSON structure. The guard and my source review, not fluency, determine whether an output reaches the allocation gate.
+AI did well at organizing the bounded evidence and identifying the DCF/reference-price relationship and issuer-cap constraint. It struggled with schema compliance and judgment: Gemini added more risks than permitted and invented category labels; Purdue GenAI Studio also invented a category and used the word “undervaluation” despite the base DCF value being below the reference price. The guard and my source review, not fluency, determine whether an output reaches the allocation gate.
 
 ## Locked Changed-Input Record
 
