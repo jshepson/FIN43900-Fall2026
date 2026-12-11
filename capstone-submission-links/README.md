@@ -10,7 +10,7 @@ This folder intentionally contains only the links and final checks needed for th
 | Validation and AI use (also attach `.md` to Brightspace) | https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/docs/validation-and-ai-use.md |
 | Launch post | https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/docs/launch-post.md |
 | Full manifest | https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/project-submission-manifest.csv |
-| Video 1 — build with AI | **[PASTE_YOUTUBE_URL]** |
+| Video 1 — build with AI | https://youtu.be/nY0-Yquq9AI |
 | Video 2 — technical overview | **[PASTE_YOUTUBE_URL]** |
 | Video 3 — committee presentation | **[PASTE_YOUTUBE_URL]** |
 
