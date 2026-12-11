@@ -11,7 +11,7 @@ This folder intentionally contains only the links and final checks needed for th
 | Launch post | https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/docs/launch-post.md |
 | Full manifest | https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/project-submission-manifest.csv |
 | Video 1 — build with AI | https://youtu.be/nY0-Yquq9AI |
-| Video 2 — technical overview | **[PASTE_YOUTUBE_URL]** |
+| Video 2 — technical overview | https://youtu.be/L7WQM9pJEOw |
 | Video 3 — committee presentation | **[PASTE_YOUTUBE_URL]** |
 
 Before submitting: commit/push these files; complete the Locked Changed-Input Record truthfully in two commits; upload the videos with face visible, captions/transcripts enabled, and Unlisted/Public access; then replace the three links above and check each link logged out.

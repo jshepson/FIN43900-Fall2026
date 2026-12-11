@@ -9,7 +9,7 @@ Launch post,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone
 AI component pointer,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/ai_component.py,ai_component.py request_ai_assessment,2026-12-06,,pending,pending,Guard is validate_ai_assessment
 Video 1,yes,https://youtu.be/nY0-Yquq9AI,How I built it with AI,5:27 (uploaded 2026-12-10),[add timestamps],pending,,Face on camera, Unlisted/Public, transcripts enabled; verify access logged out
 Transcript Video 1,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/transcripts/transcript-video-1.txt,Video 1 transcript,2026-12-06,,pending,pending,Update if spoken words differ
-Video 2,yes,[REPLACE_WITH_YOUTUBE_URL],Technical overview,<=10:00,[add timestamps],pending,,Face on camera, Unlisted/Public, transcripts enabled
+Video 2,yes,https://youtu.be/L7WQM9pJEOw,Technical overview,verify actual duration,[add timestamps],pending,,Face on camera, Unlisted/Public, transcripts enabled; verify access logged out
 Transcript Video 2,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/transcripts/transcript-video-2.txt,Video 2 transcript,2026-12-06,,pending,pending,Update if spoken words differ
 Video 3,yes,[REPLACE_WITH_YOUTUBE_URL],Committee presentation,<=8:00,0:00 running app,pending,,Face on camera; must open with live app
 Transcript Video 3,yes,https://github.com/jshepson/FIN43900-Fall2026/blob/main/capstone-integrated-system/transcripts/transcript-video-3.txt,Video 3 transcript,2026-12-06,,pending,pending,Update if spoken words differ
