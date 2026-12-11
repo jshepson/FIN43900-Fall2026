@@ -55,4 +55,4 @@ The base app uses the validated manual-protocol fallback at `data/ai_risk_assess
 
 ## Final submission evidence I must personally create
 
-I will record the three face-on-camera videos, upload them as Unlisted/Public YouTube videos, enable and correct captions, check links while logged out, and enter their URLs/durations in `../capstone-submission-links/README.md`. Before using the Locked Changed-Input Record, I will write my own AI-off prediction, commit it, run the test, then append the result and commit it separately. I will also document two genuinely independent AI-system outputs and my comparison before claiming that requirement is complete.
+I will record the three face-on-camera videos, upload them as Unlisted/Public YouTube videos, enable and correct captions, check links while logged out, and enter their URLs/durations in `../capstone-submission-links/README.md`. Before using the Locked Changed-Input Record, I will write my own AI-off prediction, commit it, run the test, then append the result and commit it separately. The two independent AI-system outputs and my comparison are documented in `docs/validation-and-ai-use.md`.

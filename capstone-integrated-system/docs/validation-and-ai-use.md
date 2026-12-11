@@ -10,7 +10,7 @@
 | Growth, WACC, terminal growth | Prior DCF analyst assumptions | 2026-09-10 | Five-year FCFF path; 10.0% WACC; 3.0% terminal growth | Assumptions dominate value |
 | Reference price | Prior DCF memo | 2026-09-09 close, checked 2026-09-10 | $223.67 comparison price | Not live/current price |
 | Issuer-cap design | [Project 2 Meridian app](../../project-2-submission/app.py) | Reused design only | 5% single-company-sleeve cap in this illustrative gate | The earlier all-equity classroom universe was inherited, not committee-selected; I exclude it from this calculation |
-| AI risk packet | `data/ai_risk_assessment.json` | Frozen demonstration packet; must be replaced by preserved provider output before final submission | Structured modifier gates allocation | An LLM cannot verify facts or portfolio suitability |
+| AI risk packet | `data/ai_risk_assessment.json`; preserved raw outputs in `docs/ai-evidence/` | Gemini 2026-12-10 7:18 PM; Purdue GenAI Studio 2026-12-10 7:20 PM | Manually corrected, schema-validated modifier gates allocation; raw provider outputs retained | An LLM cannot verify facts or portfolio suitability |
 
 ## Validation register
 
@@ -33,7 +33,7 @@ The AI task is to classify the material risk of a bounded evidence packet in sho
 
 ### Manual fallback protocol (admissible if API access fails)
 
-No Purdue credential is committed. The app is deliberately runnable with its manual fallback. Before final submission, I will either record the official Purdue GenAI Studio model/version/date after a successful guarded call, or preserve the complete manual protocol: the prompt, the raw output, the provider/model/version shown to me, the date, and my validation.
+No Purdue credential is committed. The app is deliberately runnable with its manual fallback. I preserved the complete manual protocol: the prompt, both raw outputs, provider names, the model/version visibility limitation, timestamps, and my validation.
 
 **Exact prompt:** the complete string returned by `ai_component.build_prompt()` (also visible in source). It supplies only DCF-1, DCF-2, PORT-1, and PORT-2 and requires exact JSON.
 
